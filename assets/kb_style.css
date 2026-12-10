@@ -351,6 +351,10 @@ table.mini-table { width: auto; font-size: 15px; }
 }
 .mini-table td:first-child { text-align: left; padding-left: 0; }
 
+/* SI prefix table (Fractions / Multiples): wider gap between the two columns */
+.prefix-table th:first-child,
+.prefix-table td:first-child { padding-right: 48px; }
+
 /* Intro line with an "Expand all" button on the right */
 .intro-bar {
   display: flex;
