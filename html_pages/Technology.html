@@ -93,6 +93,36 @@
       </div>
     </article>
 
+    <article class="card row-card title-box" id="ai-concepts-answering">
+      <div class="title-line"><h3>How an LLM Answers</h3><span class="origin"><span class="label">Topics</span><span class="value">Parametric knowledge · In-context learning · Abstention</span></span></div>
+      <div class="more">
+        <ul>
+          <li><strong>Parametric knowledge:</strong> after pre-training and post-training (incl. RL), a model can answer from its <strong>trained weights alone</strong>, with no search, database, or API; enough for general concepts, coding patterns, explanations, and language tasks well covered in its training data.</li>
+          <li><strong>Next-token prediction:</strong> the prompt is split into tokens; the model predicts the answer <strong>one token at a time</strong> from probabilities encoded in its weights and attention layers.</li>
+          <li><strong>Pre-training vs RL:</strong> pre-training builds language patterns, reasoning habits, and factual associations; RL shapes <strong>how</strong> it answers (format, conciseness, following instructions, refusing unsafe requests, reasoning step by step instead of guessing).</li>
+          <li><strong>Limits of weights alone:</strong> no facts after the knowledge cutoff, no access to your live files, records, or real-time feeds, and a higher hallucination risk on niche facts, exact numbers, and citations.</li>
+          <li><strong>With tools attached:</strong> the system uses its weights when they suffice and fetches sources (e.g., web search) only when fresh, verifiable, or specific data is needed.</li>
+        </ul>
+        <ul>
+          <li><strong>Facts not in its weights</strong> cannot come from thin air; one of four things happens:</li>
+          <li><strong>In-context learning:</strong> definitions, notes, or rules pasted in the prompt are read through <strong>attention</strong> and applied for that session; the weights do not change.</li>
+          <li><strong>Fetched by tools:</strong> RAG, search, or APIs insert documents, database rows, or live results into the context window before the answer is generated.</li>
+          <li><strong>Recombined abstractions:</strong> many "new" prompts (hypotheticals, analogies, made-up rules) mix familiar building blocks; the model transfers learned reasoning patterns to the stated premises.</li>
+          <li><strong>Abstention or hallucination:</strong> with no context or tools, a model trained to know its limits says it does not know; otherwise, since it optimizes for a <strong>plausible continuation, not truth</strong>, it may invent a fluent, wrong answer.</li>
+        </ul>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>Parametric knowledge</td><td>Answers from <strong>weights alone</strong> <em>(memory, no lookup)</em></td></tr>
+          <tr><td>RL</td><td>Shapes <strong>how</strong> it answers, not what it knows</td></tr>
+          <tr><td>In-context learning</td><td>Uses <strong>pasted text</strong>; weights unchanged</td></tr>
+          <tr><td>Missing facts</td><td>Prompt, <strong>tools</strong>, recombination, or <strong>"I don't know"</strong></td></tr>
+          <tr><td>Hallucination cause</td><td>Optimizes <strong>plausible</strong>, not <strong>true</strong></td></tr>
+        </table>
+      </div>
+    </article>
+
     <article class="card row-card title-box" id="ai-concepts-using">
       <div class="title-line"><h3>Using AI</h3><span class="origin"><span class="label">Topics</span><span class="value">Prompt · Token · Context window · RAG · Agent</span></span></div>
       <div class="more">
