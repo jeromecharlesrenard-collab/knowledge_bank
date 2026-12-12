@@ -15,7 +15,7 @@
 
   <header>
     <h1>Technology</h1>
-    <p>Technology notes and references: AI key concepts and abbreviations, AI assistants such as Claude, and tools to keep at hand.</p>
+    <p>Technology notes and references: AI key concepts, agents, and abbreviations, AI assistants such as Claude, and tools to keep at hand.</p>
   </header>
 
   <p class="intro">Technology notes grouped by subject. Click a box to open it.</p>
@@ -117,6 +117,38 @@
           <tr><td>RAG</td><td><strong>Fetch</strong> documents, then <strong>answer</strong></td></tr>
           <tr><td>Agent</td><td>Plans and acts with <strong>tools</strong></td></tr>
           <tr><td>Temperature</td><td>Low = <strong>focused</strong>, high = <strong>creative</strong></td></tr>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="ai-concepts-agentic">
+      <div class="title-line"><h3>Agents &amp; Agentic Systems</h3><span class="origin"><span class="label">Topics</span><span class="value">Deterministic app vs agent · Workflow · Hybrid · Examples</span></span></div>
+      <div class="more">
+        <ul>
+          <li><strong>Deterministic app:</strong> code you wrote defines every branch, rule, and step; same input = same output; handles only the cases you planned; easy to test and audit, with predictable cost and speed.</li>
+          <li><strong>Agentic system:</strong> an LLM runs in a loop: reads the goal, picks a tool (API call, database query, code), checks the result, and decides the next step; the path is worked out <strong>at runtime</strong>, not hard-coded.</li>
+          <li><strong>Strengths and costs:</strong> agents handle vague, open-ended, or new inputs (unstructured documents, messy requests, multi-step research), but results vary between runs, each run costs more and is slower, and they need <strong>guardrails, logging, and evaluation</strong>.</li>
+          <li><strong>Key difference:</strong> who decides the flow, <strong>your code or the model</strong>; most agents are themselves Python apps that hand control to an LLM (e.g., Claude tool use, LangGraph, OpenAI Agents SDK).</li>
+          <li><strong>Agentic workflow vs agent:</strong> in a workflow the LLM steps are fixed in code; an agent chooses its own steps and tools. Anthropic uses <strong>"agentic systems"</strong> as the umbrella term for both; in everyday use, "AI agent" is more common.</li>
+          <li><strong>Hybrid:</strong> most production systems use deterministic code for critical paths (e.g., order execution, risk limits) and an agent only where judgment is needed.</li>
+          <li><strong>Rule of thumb:</strong> rules known and fixed = write the code; inputs or steps that cannot be specified ahead of time (triaging emails, extracting data from documents, research and drafting) = use an agent.</li>
+        </ul>
+        <ul>
+          <li><strong>Coding agents:</strong> Claude Code, OpenAI Codex, GitHub Copilot agent mode, Devin; write, debug, and deploy code.</li>
+          <li><strong>Browser / computer-use agents:</strong> ChatGPT agent, Gemini Agent Mode, Claude computer use; fill forms and complete tasks on websites.</li>
+          <li><strong>Customer service agents:</strong> Salesforce Agentforce, Intercom Fin; customer service and research/data analysis are the top agent uses (about <strong>25%</strong> each in a LangChain survey).</li>
+          <li><strong>Enterprise workflow frameworks:</strong> LangChain/LangGraph, CrewAI, Microsoft Copilot Studio; connect data, LLMs, and APIs to automate internal processes (e.g., pulling key clauses from contracts).</li>
+          <li><strong>Research agents:</strong> Deep Research (ChatGPT, Gemini, Perplexity) and Research (Claude); plan their own searches, read the results, and write a report.</li>
+        </ul>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>Deterministic app</td><td><strong>Your code</strong> decides; same input = same output</td></tr>
+          <tr><td>Agent</td><td><strong>The LLM</strong> decides the next step <strong>at runtime</strong></td></tr>
+          <tr><td>Workflow vs agent</td><td>Workflow = <strong>fixed steps</strong>; agent = <strong>picks its own</strong></td></tr>
+          <tr><td>Hybrid</td><td>Code for <strong>critical paths</strong>, agent for <strong>judgment</strong></td></tr>
+          <tr><td>Rule of thumb</td><td>Known rules = <strong>code</strong>; open-ended = <strong>agent</strong></td></tr>
         </table>
       </div>
     </article>
