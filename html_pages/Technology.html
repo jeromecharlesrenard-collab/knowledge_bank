@@ -212,76 +212,95 @@
   <div class="rows">
 
     <article class="card row-card title-box" id="ai-abbreviations-core">
-      <div class="title-line"><h3>Core Terms</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">AGI · AI · DL · GenAI · GPT · LLM · ML · NN</span></span></div>
+      <div class="title-line"><h3>Core Terms</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">AGI · AI · ASI · CV · DL · GenAI · LLM · ML · NLP · OCR · SLM</span></span></div>
       <div class="more">
         <ul>
-          <li><strong>AGI:</strong> Artificial General Intelligence (human-level)</li>
-          <li><strong>AI:</strong> Artificial Intelligence</li>
-          <li><strong>ASI:</strong> Artificial Superintelligence (beyond human level)</li>
-          <li><strong>CV:</strong> Computer Vision</li>
-          <li><strong>DL:</strong> Deep Learning</li>
-          <li><strong>GenAI:</strong> Generative AI</li>
-          <li><strong>GPT:</strong> Generative Pre-trained Transformer</li>
-          <li><strong>LLM:</strong> Large Language Model</li>
-          <li><strong>ML:</strong> Machine Learning</li>
-          <li><strong>NLP:</strong> Natural Language Processing</li>
-          <li><strong>NN:</strong> Neural Network</li>
-          <li><strong>OCR:</strong> Optical Character Recognition (text from images)</li>
-          <li><strong>SLM:</strong> Small Language Model</li>
+          <li><strong>AGI:</strong> Artificial General Intelligence; hypothetical AI matching humans across most intellectual tasks.</li>
+          <li><strong>AI:</strong> Artificial Intelligence; computer systems that perform tasks normally needing human intelligence.</li>
+          <li><strong>ASI:</strong> Artificial Superintelligence; hypothetical AI that surpasses humans in every field.</li>
+          <li><strong>CV:</strong> Computer Vision; AI that understands images and video (faces, objects, scenes).</li>
+          <li><strong>DL:</strong> Deep Learning; machine learning with many-layered neural networks.</li>
+          <li><strong>GenAI:</strong> Generative AI; AI that creates new text, images, audio, video, or code.</li>
+          <li><strong>LLM:</strong> Large Language Model; huge text-trained model that predicts the next token (Claude, GPT, Gemini).</li>
+          <li><strong>ML:</strong> Machine Learning; AI that learns patterns from data instead of hand-written rules.</li>
+          <li><strong>NLP:</strong> Natural Language Processing; AI that reads, understands, and writes human language.</li>
+          <li><strong>OCR:</strong> Optical Character Recognition; turns text in images or scans into editable text.</li>
+          <li><strong>SLM:</strong> Small Language Model; compact model (a few billion parameters or less) that can run on a phone or PC.</li>
         </ul>
       </div>
       <div class="recap" hidden>
         <table class="recap-table">
           <tr><th>Item</th><th>Remember</th></tr>
-          <tr><td>AGI</td><td><strong>General</strong> = human-level</td></tr>
-          <tr><td>GPT</td><td><strong>Generative Pre-trained Transformer</strong></td></tr>
-          <tr><td>LLM</td><td><strong>Large Language Model</strong></td></tr>
-          <tr><td>NLP</td><td><strong>Natural Language Processing</strong></td></tr>
+          <tr><td>AI &gt; ML &gt; DL</td><td>Each is a <strong>subset</strong> of the previous one</td></tr>
+          <tr><td>AGI / ASI</td><td><strong>Human-level</strong> / <strong>beyond human</strong> <em>(both hypothetical)</em></td></tr>
+          <tr><td>LLM vs SLM</td><td><strong>Large</strong> (cloud) vs <strong>small</strong> (on device)</td></tr>
+          <tr><td>NLP / CV</td><td><strong>Language</strong> / <strong>vision</strong></td></tr>
+          <tr><td>OCR</td><td><strong>Image</strong> to <strong>text</strong></td></tr>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="ai-abbreviations-architectures">
+      <div class="title-line"><h3>Model Architectures</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">CNN · GAN · GPT · NN · RNN</span></span></div>
+      <div class="more">
+        <ul>
+          <li><strong>CNN:</strong> Convolutional Neural Network; scans images with small filters to detect edges, shapes, and objects.</li>
+          <li><strong>GAN:</strong> Generative Adversarial Network; a generator makes fakes, a discriminator tries to spot them, and both improve (2014).</li>
+          <li><strong>GPT:</strong> Generative Pre-trained Transformer; OpenAI's LLM family (since 2018), the model behind ChatGPT.</li>
+          <li><strong>NN:</strong> Neural Network; layers of connected "neurons" whose weights are adjusted during training.</li>
+          <li><strong>RNN:</strong> Recurrent Neural Network; reads sequences one step at a time; the main text model before transformers.</li>
+        </ul>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>CNN</td><td><strong>Images</strong> <em>(filters scan the picture)</em></td></tr>
+          <tr><td>GAN</td><td><strong>Forger vs detective</strong></td></tr>
+          <tr><td>GPT</td><td><strong>Generative Pre-trained Transformer</strong> <em>(ChatGPT)</em></td></tr>
+          <tr><td>RNN</td><td><strong>Sequences</strong>, replaced by transformers</td></tr>
         </table>
       </div>
     </article>
 
     <article class="card row-card title-box" id="ai-abbreviations-training">
-      <div class="title-line"><h3>Training &amp; Hardware</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">FLOPS · GPU · RL · RLHF · SFT · TPU</span></span></div>
+      <div class="title-line"><h3>Training &amp; Hardware</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">FLOPS · GPU · LoRA · NPU · RL · RLHF · SFT · TPU</span></span></div>
       <div class="more">
         <ul>
-          <li><strong>CNN:</strong> Convolutional Neural Network (images)</li>
-          <li><strong>FLOPS:</strong> Floating-Point Operations Per Second (computing power)</li>
-          <li><strong>GAN:</strong> Generative Adversarial Network</li>
-          <li><strong>GPU:</strong> Graphics Processing Unit (main AI chip, e.g., Nvidia)</li>
-          <li><strong>LoRA:</strong> Low-Rank Adaptation (cheap, lightweight fine-tuning)</li>
-          <li><strong>NPU:</strong> Neural Processing Unit (AI chip in phones and PCs)</li>
-          <li><strong>RL:</strong> Reinforcement Learning</li>
-          <li><strong>RLHF:</strong> Reinforcement Learning from Human Feedback</li>
-          <li><strong>RNN:</strong> Recurrent Neural Network (sequences, before transformers)</li>
-          <li><strong>SFT:</strong> Supervised Fine-Tuning</li>
-          <li><strong>TPU:</strong> Tensor Processing Unit (Google AI chip)</li>
+          <li><strong>FLOPS:</strong> Floating-Point Operations Per Second; measures chip speed (<strong>FLOPs</strong>, small "s" = total operations, measures training size).</li>
+          <li><strong>GPU:</strong> Graphics Processing Unit; runs thousands of calculations in parallel; the main AI chip (e.g., Nvidia).</li>
+          <li><strong>LoRA:</strong> Low-Rank Adaptation; cheap fine-tuning that trains small add-on weights while the original model stays frozen.</li>
+          <li><strong>NPU:</strong> Neural Processing Unit; low-power AI chip built into phones and PCs.</li>
+          <li><strong>RL:</strong> Reinforcement Learning; learning by trial and error from rewards and penalties.</li>
+          <li><strong>RLHF:</strong> Reinforcement Learning from Human Feedback; people rate answers and the model learns to prefer the better ones.</li>
+          <li><strong>SFT:</strong> Supervised Fine-Tuning; training on example prompts paired with ideal answers.</li>
+          <li><strong>TPU:</strong> Tensor Processing Unit; Google's custom AI chip.</li>
         </ul>
       </div>
       <div class="recap" hidden>
         <table class="recap-table">
           <tr><th>Item</th><th>Remember</th></tr>
           <tr><td>FLOPS</td><td>Measures <strong>computing power</strong></td></tr>
-          <tr><td>GPU</td><td>Main <strong>AI chip</strong> <em>(Nvidia)</em></td></tr>
-          <tr><td>RLHF</td><td>Learning from <strong>Human Feedback</strong></td></tr>
-          <tr><td>TPU</td><td><strong>Google</strong> AI chip</td></tr>
+          <tr><td>GPU / TPU / NPU</td><td><strong>Nvidia</strong> / <strong>Google</strong> / <strong>phones and PCs</strong></td></tr>
+          <tr><td>SFT</td><td>Learns from <strong>ideal answers</strong></td></tr>
+          <tr><td>RLHF</td><td>Learns from <strong>human ratings</strong></td></tr>
+          <tr><td>LoRA</td><td><strong>Cheap</strong> fine-tuning</td></tr>
         </table>
       </div>
     </article>
 
     <article class="card row-card title-box" id="ai-abbreviations-usage">
-      <div class="title-line"><h3>Usage &amp; Integration</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">API · CoT · MCP · RAG · SDK · STT · TTS</span></span></div>
+      <div class="title-line"><h3>Usage &amp; Integration</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">API · ASR · CLI · CoT · HITL · MCP · RAG · SDK · STT · TTS</span></span></div>
       <div class="more">
         <ul>
-          <li><strong>API:</strong> Application Programming Interface (how apps call a model)</li>
-          <li><strong>CLI:</strong> Command-Line Interface (e.g., Claude Code in a terminal)</li>
-          <li><strong>CoT:</strong> Chain of Thought (step-by-step reasoning)</li>
-          <li><strong>HITL:</strong> Human in the Loop (a person reviews or approves)</li>
-          <li><strong>MCP:</strong> Model Context Protocol</li>
-          <li><strong>RAG:</strong> Retrieval-Augmented Generation</li>
-          <li><strong>SDK:</strong> Software Development Kit</li>
-          <li><strong>STT / ASR:</strong> Speech-to-Text / Automatic Speech Recognition</li>
-          <li><strong>TTS:</strong> Text-to-Speech</li>
+          <li><strong>API:</strong> Application Programming Interface; the way one program calls another, e.g., an app sending prompts to a model.</li>
+          <li><strong>CLI:</strong> Command-Line Interface; a tool used by typing commands in a terminal (e.g., Claude Code).</li>
+          <li><strong>CoT:</strong> Chain of Thought; the model reasons step by step before answering, improving accuracy.</li>
+          <li><strong>HITL:</strong> Human in the Loop; a person reviews or approves the AI's work before it takes effect.</li>
+          <li><strong>MCP:</strong> Model Context Protocol; open standard (Anthropic, 2024) connecting AI apps to tools and data.</li>
+          <li><strong>RAG:</strong> Retrieval-Augmented Generation; fetches relevant documents first, then answers from them.</li>
+          <li><strong>SDK:</strong> Software Development Kit; ready-made code libraries for building on a platform or API.</li>
+          <li><strong>STT / ASR:</strong> Speech-to-Text / Automatic Speech Recognition; converts spoken words into text.</li>
+          <li><strong>TTS:</strong> Text-to-Speech; reads text aloud with a synthetic voice.</li>
         </ul>
       </div>
       <div class="recap" hidden>
@@ -289,8 +308,9 @@
           <tr><th>Item</th><th>Remember</th></tr>
           <tr><td>API</td><td>How apps <strong>talk to a model</strong></td></tr>
           <tr><td>CoT</td><td><strong>Step-by-step</strong> reasoning</td></tr>
-          <tr><td>MCP</td><td><strong>Model Context Protocol</strong> <em>(AI's USB port)</em></td></tr>
-          <tr><td>RAG</td><td><strong>Retrieval</strong>-Augmented Generation</td></tr>
+          <tr><td>MCP</td><td>Connects AI to <strong>tools and data</strong> <em>(AI's USB port)</em></td></tr>
+          <tr><td>RAG</td><td><strong>Fetch</strong> documents, then <strong>answer</strong></td></tr>
+          <tr><td>STT / TTS</td><td><strong>Voice to text</strong> / <strong>text to voice</strong></td></tr>
         </table>
       </div>
     </article>
