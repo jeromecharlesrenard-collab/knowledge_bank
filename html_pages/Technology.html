@@ -15,7 +15,7 @@
 
   <header>
     <h1>Technology</h1>
-    <p>Technology notes and references: AI assistants such as Claude, tools, and key resources to keep at hand.</p>
+    <p>Technology notes and references: AI key concepts and abbreviations, AI assistants such as Claude, and tools to keep at hand.</p>
   </header>
 
   <p class="intro">Technology notes grouped by subject. Click a box to open it.</p>
@@ -35,6 +35,215 @@
         <table class="recap-table">
           <tr><th>Item</th><th>Remember</th></tr>
           <tr><td>New session tab</td><td><strong>Ctrl+Shift+P</strong> &gt; <strong>Claude Code: Open in New Tab</strong> <em>(Command Palette)</em></td></tr>
+        </table>
+      </div>
+    </article>
+
+  </div>
+
+  <h2 id="ai-key-concepts">AI Key Concepts</h2>
+
+  <div class="rows">
+
+    <article class="card row-card title-box" id="ai-concepts-models">
+      <div class="title-line"><h3>Models</h3><span class="origin"><span class="label">Topics</span><span class="value">AI · ML · Neural networks · LLM · Transformer</span></span></div>
+      <div class="more">
+        <ul>
+          <li><strong>Artificial intelligence (AI):</strong> computer systems that perform tasks normally needing human intelligence (language, vision, reasoning, decisions).</li>
+          <li><strong>Machine learning (ML):</strong> AI that learns patterns from data instead of following hand-written rules.</li>
+          <li><strong>Neural network:</strong> layers of connected "neurons" whose weights are adjusted during training; <strong>deep learning</strong> = neural networks with many layers.</li>
+          <li><strong>Large language model (LLM):</strong> a very large neural network trained on huge amounts of text to predict the next token; it writes, answers, summarizes, translates, and codes (e.g., <strong>Claude</strong>, GPT, Gemini).</li>
+          <li><strong>Transformer:</strong> the neural network design behind modern LLMs (Google, 2017, "Attention Is All You Need"); its <strong>attention</strong> mechanism weighs how each word relates to every other word.</li>
+          <li><strong>Parameters:</strong> the learned weights of a model; larger models have billions to trillions.</li>
+          <li><strong>Generative AI:</strong> AI that creates new content (text, images, audio, video, code).</li>
+          <li><strong>Multimodal:</strong> a model that handles more than one input type, such as text and images.</li>
+        </ul>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>AI &gt; ML &gt; Deep learning</td><td>Each is a subset of the previous one <em>(nested circles)</em></td></tr>
+          <tr><td>LLM</td><td>Predicts the <strong>next token</strong>, trained on huge text</td></tr>
+          <tr><td>Transformer</td><td><strong>2017</strong>, built on <strong>attention</strong></td></tr>
+          <tr><td>Parameters</td><td>Learned weights: <strong>billions</strong></td></tr>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="ai-concepts-training">
+      <div class="title-line"><h3>Training</h3><span class="origin"><span class="label">Topics</span><span class="value">Pre-training · Fine-tuning · RLHF · Inference</span></span></div>
+      <div class="more">
+        <ul>
+          <li><strong>Training data:</strong> the examples a model learns from (text, images, code).</li>
+          <li><strong>Pre-training:</strong> the first, most expensive phase; the model learns language and general knowledge from a huge dataset.</li>
+          <li><strong>Fine-tuning:</strong> further training on a smaller, targeted dataset to specialize or improve behavior.</li>
+          <li><strong>RLHF:</strong> reinforcement learning from human feedback; people rate answers and the model learns to prefer the better ones.</li>
+          <li><strong>Knowledge cutoff:</strong> the date after which the model has no training data; newer facts need search or provided documents.</li>
+          <li><strong>Inference:</strong> running a trained model to produce an answer (as opposed to training it).</li>
+        </ul>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>Pre-training</td><td>Learns from <strong>huge data</strong> <em>(school)</em></td></tr>
+          <tr><td>Fine-tuning</td><td>Specializes on <strong>smaller data</strong> <em>(job training)</em></td></tr>
+          <tr><td>RLHF</td><td>Learns from <strong>human ratings</strong></td></tr>
+          <tr><td>Inference</td><td>Using the model, not training it</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="ai-concepts-using">
+      <div class="title-line"><h3>Using AI</h3><span class="origin"><span class="label">Topics</span><span class="value">Prompt · Token · Context window · RAG · Agent</span></span></div>
+      <div class="more">
+        <ul>
+          <li><strong>Prompt:</strong> the instructions or question given to the model; a <strong>system prompt</strong> sets its role and rules for the whole conversation.</li>
+          <li><strong>Prompt engineering:</strong> writing clear, specific prompts (context, examples, desired format) to get better results.</li>
+          <li><strong>Token:</strong> the unit a model reads and writes, about <strong>3/4 of an English word</strong> (100 tokens ≈ 75 words); usage and pricing are counted in tokens.</li>
+          <li><strong>Context window:</strong> the maximum text (in tokens) a model can consider at once, prompt and answer included.</li>
+          <li><strong>Temperature:</strong> a setting for randomness; low = focused and consistent, high = more varied and creative.</li>
+          <li><strong>Embedding:</strong> text turned into a list of numbers so that similar meanings sit close together; used for semantic search.</li>
+          <li><strong>RAG:</strong> retrieval-augmented generation; the system first fetches relevant documents, then the model answers from them.</li>
+          <li><strong>Tool use:</strong> the model calls external functions (search, calculator, code, APIs) to act or get facts.</li>
+          <li><strong>AI agent:</strong> a model that plans and carries out multi-step tasks on its own, using tools (e.g., <strong>Claude Code</strong> editing files and running commands).</li>
+          <li><strong>MCP:</strong> Model Context Protocol, an open standard (Anthropic, 2024) that connects AI apps to tools and data sources.</li>
+        </ul>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>Token</td><td>About <strong>3/4 of a word</strong></td></tr>
+          <tr><td>Context window</td><td>The model's <strong>working memory</strong></td></tr>
+          <tr><td>RAG</td><td><strong>Fetch</strong> documents, then <strong>answer</strong></td></tr>
+          <tr><td>Agent</td><td>Plans and acts with <strong>tools</strong></td></tr>
+          <tr><td>Temperature</td><td>Low = <strong>focused</strong>, high = <strong>creative</strong></td></tr>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="ai-concepts-limits">
+      <div class="title-line"><h3>Limits &amp; Safety</h3><span class="origin"><span class="label">Topics</span><span class="value">Hallucination · Bias · Alignment · AGI</span></span></div>
+      <div class="more">
+        <ul>
+          <li><strong>Hallucination:</strong> a confident but false or made-up answer; check important facts against sources.</li>
+          <li><strong>Bias:</strong> unfair or skewed output inherited from the training data.</li>
+          <li><strong>Alignment:</strong> making AI behave according to human intentions and values (helpful, honest, harmless).</li>
+          <li><strong>Prompt injection:</strong> hidden instructions in a web page, file, or email that try to hijack the model.</li>
+          <li><strong>AGI:</strong> artificial general intelligence, a hypothetical AI matching humans across most intellectual tasks; not yet achieved.</li>
+        </ul>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>Hallucination</td><td>Confident but <strong>false</strong> <em>(always verify)</em></td></tr>
+          <tr><td>Alignment</td><td>AI follows <strong>human values</strong></td></tr>
+          <tr><td>Prompt injection</td><td><strong>Hidden instructions</strong> in content</td></tr>
+          <tr><td>AGI</td><td>Human-level AI, <strong>not yet</strong> achieved</td></tr>
+        </table>
+      </div>
+    </article>
+
+  </div>
+
+  <h2 id="ai-abbreviations">AI Abbreviations</h2>
+
+  <div class="rows">
+
+    <article class="card row-card title-box" id="ai-abbreviations-core">
+      <div class="title-line"><h3>Core Terms</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">AI · AGI · ML · DL · NN · LLM · GPT · GenAI</span></span></div>
+      <div class="more">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Abbreviation</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><strong>AI</strong></td><td>Artificial Intelligence</td></tr>
+              <tr><td><strong>AGI</strong></td><td>Artificial General Intelligence (human-level)</td></tr>
+              <tr><td><strong>ASI</strong></td><td>Artificial Superintelligence (beyond human level)</td></tr>
+              <tr><td><strong>ML</strong></td><td>Machine Learning</td></tr>
+              <tr><td><strong>DL</strong></td><td>Deep Learning</td></tr>
+              <tr><td><strong>NN</strong></td><td>Neural Network</td></tr>
+              <tr><td><strong>LLM</strong></td><td>Large Language Model</td></tr>
+              <tr><td><strong>SLM</strong></td><td>Small Language Model</td></tr>
+              <tr><td><strong>GPT</strong></td><td>Generative Pre-trained Transformer</td></tr>
+              <tr><td><strong>GenAI</strong></td><td>Generative AI</td></tr>
+              <tr><td><strong>NLP</strong></td><td>Natural Language Processing</td></tr>
+              <tr><td><strong>CV</strong></td><td>Computer Vision</td></tr>
+              <tr><td><strong>OCR</strong></td><td>Optical Character Recognition (text from images)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>LLM</td><td><strong>Large Language Model</strong></td></tr>
+          <tr><td>GPT</td><td><strong>Generative Pre-trained Transformer</strong></td></tr>
+          <tr><td>AGI</td><td><strong>General</strong> = human-level</td></tr>
+          <tr><td>NLP</td><td><strong>Natural Language Processing</strong></td></tr>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="ai-abbreviations-training">
+      <div class="title-line"><h3>Training &amp; Hardware</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">RL · RLHF · SFT · GPU · TPU · FLOPS</span></span></div>
+      <div class="more">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Abbreviation</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><strong>RL</strong></td><td>Reinforcement Learning</td></tr>
+              <tr><td><strong>RLHF</strong></td><td>Reinforcement Learning from Human Feedback</td></tr>
+              <tr><td><strong>SFT</strong></td><td>Supervised Fine-Tuning</td></tr>
+              <tr><td><strong>LoRA</strong></td><td>Low-Rank Adaptation (cheap, lightweight fine-tuning)</td></tr>
+              <tr><td><strong>GAN</strong></td><td>Generative Adversarial Network</td></tr>
+              <tr><td><strong>CNN</strong></td><td>Convolutional Neural Network (images)</td></tr>
+              <tr><td><strong>RNN</strong></td><td>Recurrent Neural Network (sequences, before transformers)</td></tr>
+              <tr><td><strong>GPU</strong></td><td>Graphics Processing Unit (main AI chip, e.g., Nvidia)</td></tr>
+              <tr><td><strong>TPU</strong></td><td>Tensor Processing Unit (Google AI chip)</td></tr>
+              <tr><td><strong>NPU</strong></td><td>Neural Processing Unit (AI chip in phones and PCs)</td></tr>
+              <tr><td><strong>FLOPS</strong></td><td>Floating-Point Operations Per Second (computing power)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>RLHF</td><td>Learning from <strong>Human Feedback</strong></td></tr>
+          <tr><td>GPU</td><td>Main <strong>AI chip</strong> <em>(Nvidia)</em></td></tr>
+          <tr><td>TPU</td><td><strong>Google</strong> AI chip</td></tr>
+          <tr><td>FLOPS</td><td>Measures <strong>computing power</strong></td></tr>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="ai-abbreviations-usage">
+      <div class="title-line"><h3>Usage &amp; Integration</h3><span class="origin"><span class="label">Abbreviations</span><span class="value">API · SDK · RAG · MCP · CoT · TTS · STT</span></span></div>
+      <div class="more">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Abbreviation</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td><strong>API</strong></td><td>Application Programming Interface (how apps call a model)</td></tr>
+              <tr><td><strong>SDK</strong></td><td>Software Development Kit</td></tr>
+              <tr><td><strong>CLI</strong></td><td>Command-Line Interface (e.g., Claude Code in a terminal)</td></tr>
+              <tr><td><strong>RAG</strong></td><td>Retrieval-Augmented Generation</td></tr>
+              <tr><td><strong>MCP</strong></td><td>Model Context Protocol</td></tr>
+              <tr><td><strong>CoT</strong></td><td>Chain of Thought (step-by-step reasoning)</td></tr>
+              <tr><td><strong>TTS</strong></td><td>Text-to-Speech</td></tr>
+              <tr><td><strong>STT / ASR</strong></td><td>Speech-to-Text / Automatic Speech Recognition</td></tr>
+              <tr><td><strong>HITL</strong></td><td>Human in the Loop (a person reviews or approves)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <tr><th>Item</th><th>Remember</th></tr>
+          <tr><td>API</td><td>How apps <strong>talk to a model</strong></td></tr>
+          <tr><td>RAG</td><td><strong>Retrieval</strong>-Augmented Generation</td></tr>
+          <tr><td>MCP</td><td><strong>Model Context Protocol</strong> <em>(AI's USB port)</em></td></tr>
+          <tr><td>CoT</td><td><strong>Step-by-step</strong> reasoning</td></tr>
         </table>
       </div>
     </article>
