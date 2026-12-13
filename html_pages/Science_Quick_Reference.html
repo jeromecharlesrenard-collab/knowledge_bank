@@ -15,7 +15,7 @@
 
   <header>
     <h1>Science Quick Reference</h1>
-    <p>Handy facts and figures: astronomy, Earth, temperatures, physics and math, units and conversions, energy and power, and weather.</p>
+    <p>Handy facts and figures: astronomy, Earth, satellite orbits, temperatures, physics and math, units and conversions, energy and power, and weather.</p>
   </header>
 
   <p class="intro">Key numbers to keep at hand, grouped by subject. Click a box to open it. Values marked ~ are approximate.</p>
@@ -101,6 +101,36 @@
             <tr><td>Fresh water</td><td>Only <strong>2.5%</strong>, mostly ice</td></tr>
             <tr><td>Air</td><td><strong>78% nitrogen</strong>, <strong>21% oxygen</strong></td></tr>
             <tr><td>People</td><td><strong>8 billion</strong> alive; <strong>~120 billion</strong> ever born <em>(1 in 15 is alive now)</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box" id="satellite-orbits">
+      <div class="title-line"><h3>Satellite Orbits</h3><span class="origin"><span class="label">Topics</span><span class="value">LEO · MEO · GEO · SSO · HEO · GTO · Lagrange points</span></span></div>
+      <div class="more">
+        <dl class="tl-list">
+          <dt>LEO (Low Earth Orbit)</dt><dd><strong>~160 – 2,000 km</strong> up; one lap in <strong>~90 – 120 min</strong> at <strong>~7.8 km/s</strong> (~28,000 km/h). Home of the <strong>ISS</strong> (~400 km, 92 min), <strong>Hubble</strong> (~540 km), and <strong>Starlink</strong> (~550 km); low signal delay, but slight air drag slowly pulls satellites down</dd>
+          <dt>MEO (Medium Earth Orbit)</dt><dd><strong>~2,000 – 35,786 km</strong>; one lap in <strong>~2 – 24 h</strong>. Home of navigation satellites: <strong>GPS</strong> (~20,200 km, <strong>~12 h</strong> orbit), Galileo, GLONASS</dd>
+          <dt>GEO (Geostationary Orbit)</dt><dd><strong>35,786 km</strong> above the <strong>equator</strong>; one lap in <strong>23 h 56 min</strong> (one Earth rotation) at ~3.1 km/s, so the satellite <strong>stays over one spot</strong> and dishes can point at it fixed. Used for <strong>TV</strong>, weather, and communications; signal delay <strong>~0.25 s</strong> up and down. <strong>Geosynchronous (GSO)</strong> has the same period but is tilted, so it drifts north-south in a figure 8</dd>
+          <dt>SSO (Sun-Synchronous Orbit)</dt><dd><strong>~600 – 800 km</strong>, near-polar (<strong>~98°</strong> tilt); passes over each place at the <strong>same local solar time</strong>, giving constant lighting for <strong>Earth imaging</strong> and spy satellites</dd>
+          <dt>Polar orbit</dt><dd>Tilt <strong>~90°</strong>, crossing both poles; Earth turns underneath, so the satellite <strong>sees the whole planet</strong> over time</dd>
+          <dt>HEO (Highly Elliptical Orbit)</dt><dd>Very stretched: low point a few hundred km, high point up to <strong>~40,000 km</strong>; the satellite lingers near the high point. <strong>Molniya</strong> (12 h, 63.4° tilt) covers <strong>high latitudes</strong> (Russia, Arctic) that GEO cannot see well</dd>
+          <dt>GTO (Geostationary Transfer Orbit)</dt><dd>Elliptical <strong>stepping stone</strong> from LEO up to GEO; the satellite fires its engine at the high point to circularize at 35,786 km</dd>
+          <dt>Graveyard orbit</dt><dd><strong>~300 km above GEO</strong>, where old GEO satellites are parked at end of life to free the belt</dd>
+          <dt>Lagrange points</dt><dd>Spots where the Sun's and Earth's pull balance; <strong>L1</strong> and <strong>L2</strong> are <strong>~1.5 million km</strong> from Earth. <strong>L1</strong>: solar observatories (SOHO); <strong>L2</strong>: <strong>James Webb</strong> telescope</dd>
+        </dl>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <thead><tr><th>Item</th><th>Remember</th></tr></thead>
+          <tbody>
+            <tr><td>LEO</td><td>Up to <strong>2,000 km</strong>; lap in <strong>90 min</strong> <em>(ISS, Starlink)</em></td></tr>
+            <tr><td>MEO</td><td><strong>2,000 – 36,000 km</strong> <em>(GPS, 12 h lap)</em></td></tr>
+            <tr><td>GEO</td><td><strong>36,000 km</strong> over the equator; <strong>fixed</strong> in the sky <em>(TV dishes)</em></td></tr>
+            <tr><td>SSO / polar</td><td>Over the <strong>poles</strong>; same <strong>sun time</strong> each pass <em>(Earth photos)</em></td></tr>
+            <tr><td>HEO</td><td>Stretched oval; lingers over <strong>far north</strong> <em>(Molniya)</em></td></tr>
+            <tr><td>L2</td><td><strong>1.5 million km</strong> away <em>(James Webb)</em></td></tr>
           </tbody>
         </table>
       </div>
@@ -283,7 +313,7 @@
   </div>
 
   <footer>
-    Source: JCR research. Created 2026-10-17; updated 2026-12-10.
+    Source: JCR research. Created 2026-10-17; updated 2026-12-13.
   </footer>
 
 </div>
