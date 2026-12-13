@@ -15,7 +15,7 @@
 
   <header>
     <h1>Permutation</h1>
-    <p>Factorial counts for a round table (6 and 12 people), a rectangular table (12 people), and a two-row jury (12 people) — plus how those counts compare to Roger Penrose's estimate of the odds against the universe's low-entropy start.</p>
+    <p>Factorial counts for a round table (6 and 12 people), a rectangular table (12 people), and a two-row jury (12 people), doubling growth (a penny over 30 days, rice on a chessboard) — plus how those counts compare to Roger Penrose's estimate of the odds against the universe's low-entropy start.</p>
   </header>
 
   <p class="intro">A permutation is one specific order of a set of distinct items. Click a box to open it.</p>
@@ -101,6 +101,45 @@
     </article>
 
     <article class="card row-card title-box">
+      <div class="title-line"><h3>Doubling Penny — 30 Days</h3><span class="origin"><span class="label">Topics</span><span class="value">Exponential growth, 2<sup>n</sup></span></span></div>
+      <div class="more">
+        <dl class="tl-list">
+          <dt>Setup</dt><dd>One penny on day 1, doubling each day: day n holds <strong>2<sup>n−1</sup></strong> cents.</dd>
+          <dt>Day 30</dt><dd><strong>2²⁹ = 536,870,912 cents = $5,368,709.12</strong>, about <strong>$5.4 million</strong>.</dd>
+        </dl>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <thead><tr><th>Item</th><th>Remember</th></tr></thead>
+          <tbody>
+            <tr><td>Penny doubled daily</td><td>Day 30: <strong>~$5.4 million</strong> <em>(2²⁹ cents)</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box">
+      <div class="title-line"><h3>Rice on a Chessboard</h3><span class="origin"><span class="label">Topics</span><span class="value">Exponential growth, 2<sup>64</sup> − 1</span></span></div>
+      <div class="more">
+        <dl class="tl-list">
+          <dt>Setup</dt><dd>One grain of rice on the first square, doubling on each of the <strong>64 squares</strong>: square n holds <strong>2<sup>n−1</sup></strong> grains.</dd>
+          <dt>Square 64</dt><dd><strong>2⁶³ = 9,223,372,036,854,775,808</strong> grains, about <strong>9.2 quintillion</strong>.</dd>
+          <dt>Whole board</dt><dd><strong>2⁶⁴ − 1 = 18,446,744,073,709,551,615</strong> grains, about <strong>18.4 quintillion</strong>.</dd>
+          <dt>Weight</dt><dd>At ~25 mg per grain: square 64 holds <strong>~230 billion tonnes</strong>, the whole board <strong>~460 billion tonnes</strong> — roughly <strong>850 years</strong> of world rice production (at ~540 million tonnes of milled rice a year).</dd>
+        </dl>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <thead><tr><th>Item</th><th>Remember</th></tr></thead>
+          <tbody>
+            <tr><td>Whole board</td><td><strong>2⁶⁴ − 1 ≈ 18 quintillion</strong> grains</td></tr>
+            <tr><td>Weight</td><td><strong>~460 billion tonnes</strong> <em>(~850 years of world rice)</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box">
       <div class="title-line"><h3>Penrose Number</h3><span class="origin"><span class="label">Topics</span><span class="value">Entropy, odds against a low-entropy Big Bang</span></span></div>
       <div class="more">
         <dl class="tl-list">
@@ -139,13 +178,16 @@
         <tr><td>Rectangular table, 12 people (rotation)</td><td>12!/2</td><td>239,500,800</td></tr>
         <tr><td>Rectangular table, 12 people (rotation + mirror)</td><td>12!/4</td><td>119,750,400</td></tr>
         <tr><td>Jury, 2 rows, 12 people</td><td>12!</td><td>479,001,600</td></tr>
+        <tr><td>Doubling penny, day 30 (cents)</td><td>2²⁹</td><td>536,870,912 ($5,368,709.12)</td></tr>
+        <tr><td>Rice on a chessboard, square 64</td><td>2⁶³</td><td>9,223,372,036,854,775,808</td></tr>
+        <tr><td>Rice on a chessboard, whole board</td><td>2⁶⁴ − 1</td><td>18,446,744,073,709,551,615</td></tr>
         <tr><td>Penrose number (odds against a low-entropy Big Bang)</td><td>~10<sup>−10¹²³</sup></td><td>1 in 10<sup>10¹²³</sup></td></tr>
       </tbody>
     </table>
   </div>
 
   <footer>
-    Source: JCR research; Roger Penrose, <em>The Emperor's New Mind</em> (1989) and <em>The Road to Reality</em> (2004). Created 2026-10-24. Updated 2026-10-24.
+    Source: JCR research; Roger Penrose, <em>The Emperor's New Mind</em> (1989) and <em>The Road to Reality</em> (2004). Created 2026-10-24. Updated 2026-12-13.
   </footer>
 
 </div>
