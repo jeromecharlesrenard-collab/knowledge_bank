@@ -15,7 +15,7 @@
 
   <header>
     <h1>Permutation</h1>
-    <p>Factorial counts for a round table (6 and 12 people), a rectangular table (12 people), and a two-row jury (12 people), doubling growth (a penny over 30 days, rice on a chessboard) — plus how those counts compare to Roger Penrose's estimate of the odds against the universe's low-entropy start.</p>
+    <p>Factorial counts for a round table (6 and 12 people), a rectangular table (12 people), and a two-row jury (12 people), a 52-card deck (52! ≈ 10⁶⁸), doubling growth (a penny over 30 days, rice on a chessboard) — plus how those counts compare to Roger Penrose's estimate of the odds against the universe's low-entropy start.</p>
   </header>
 
   <p class="intro">A permutation is one specific order of a set of distinct items. Click a box to open it.</p>
@@ -101,6 +101,26 @@
     </article>
 
     <article class="card row-card title-box">
+      <div class="title-line"><h3>Deck of 52 Cards</h3><span class="origin"><span class="label">Topics</span><span class="value">52!, probability of one shuffle</span></span></div>
+      <div class="more">
+        <dl class="tl-list">
+          <dt>Count</dt><dd><strong>52! = 80,658,175,170,943,878,571,660,636,856,403,766,975,289,505,440,883,277,824,000,000,000,000</strong>, about <strong>8 × 10⁶⁷</strong>, usually rounded to <strong>10⁶⁸</strong> (a 68-digit number).</dd>
+          <dt>Probability</dt><dd>The chance of getting one specific order from a fair shuffle is <strong>1 in 52!</strong>, about <strong>1 in 10⁶⁸</strong>.</dd>
+          <dt>Why it matters</dt><dd>Any well-shuffled deck is almost certainly in an order <strong>no deck has ever been in before</strong>: even a billion decks shuffled every second since the Big Bang (~4 × 10¹⁷ seconds) would give only ~10²⁷ orders.</dd>
+        </dl>
+      </div>
+      <div class="recap" hidden>
+        <table class="recap-table">
+          <thead><tr><th>Item</th><th>Remember</th></tr></thead>
+          <tbody>
+            <tr><td>52-card deck</td><td><strong>52! ≈ 10⁶⁸</strong> orders</td></tr>
+            <tr><td>Any good shuffle</td><td>Almost surely <strong>never seen before</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card row-card title-box">
       <div class="title-line"><h3>Doubling Penny — 30 Days</h3><span class="origin"><span class="label">Topics</span><span class="value">Exponential growth, 2<sup>n</sup></span></span></div>
       <div class="more">
         <dl class="tl-list">
@@ -178,6 +198,7 @@
         <tr><td>Rectangular table, 12 people (rotation)</td><td>12!/2</td><td>239,500,800</td></tr>
         <tr><td>Rectangular table, 12 people (rotation + mirror)</td><td>12!/4</td><td>119,750,400</td></tr>
         <tr><td>Jury, 2 rows, 12 people</td><td>12!</td><td>479,001,600</td></tr>
+        <tr><td>Deck of 52 cards (orders)</td><td>52!</td><td>≈ 8.07 × 10⁶⁷ (~10⁶⁸)</td></tr>
         <tr><td>Doubling penny, day 30 (cents)</td><td>2²⁹</td><td>536,870,912 ($5,368,709.12)</td></tr>
         <tr><td>Rice on a chessboard, square 64</td><td>2⁶³</td><td>9,223,372,036,854,775,808</td></tr>
         <tr><td>Rice on a chessboard, whole board</td><td>2⁶⁴ − 1</td><td>18,446,744,073,709,551,615</td></tr>
