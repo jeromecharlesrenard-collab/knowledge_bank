@@ -15,7 +15,7 @@
 
   <header>
     <h1>Temporary</h1>
-    <p>Two ways to make the Knowledge Bank work offline on an iPhone: Add to Home Screen (recommended) or an exported folder.</p>
+    <p>Two ways to make the Knowledge Bank work offline on an iPhone (Add to Home Screen or an exported folder), plus a France / New York / Los Angeles time-zone table.</p>
   </header>
 
   <p class="intro">The Knowledge Bank is a static website (HTML, CSS, JavaScript, images) with relative links between pages. A copy of the published files works without internet in any app that can display a local web folder. Click a box to open it.</p>
@@ -85,10 +85,41 @@
       </div>
     </article>
 
+    <article class="card row-card title-box" id="time-zones">
+      <div class="title-line"><h3>Time Zones: France, New York, Los Angeles</h3><span class="origin"><span class="label">Offset</span><span class="value">France = New York + 6 h = Los Angeles + 9 h</span></span></div>
+      <div class="more">
+        <div class="recap" hidden>
+          <table class="recap-table">
+            <thead><tr><th>Item</th><th>Remember</th></tr></thead>
+            <tbody>
+              <tr><td>France vs New York</td><td><strong>+6 hours</strong> <em>(noon NY = 6 PM Paris)</em></td></tr>
+              <tr><td>New York vs Los Angeles</td><td><strong>+3 hours</strong></td></tr>
+              <tr><td>France vs Los Angeles</td><td><strong>+9 hours</strong></td></tr>
+              <tr><td>US market hours</td><td><strong>9:30 AM&ndash;4 PM</strong> NY = <strong>3:30&ndash;10 PM</strong> France</td></tr>
+              <tr><td>DST mismatch</td><td>A few weeks in <strong>March</strong> and about one week in <strong>Oct/Nov</strong>: gap is <strong>1 hour less</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="tl-list">
+          <dt>Offsets</dt><dd>France is <strong>6 hours ahead of New York</strong> and <strong>9 hours ahead of Los Angeles</strong>; New York is <strong>3 hours ahead</strong> of Los Angeles</dd>
+          <dt>Highlighted hours</dt><dd>France <strong>3 PM&ndash;10 PM</strong> = New York <strong>9 AM&ndash;4 PM</strong> = Los Angeles <strong>6 AM&ndash;1 PM</strong>; covers the US stock market regular session (<strong>9:30 AM&ndash;4 PM</strong> New York time)</dd>
+          <dt>Exception</dt><dd>The US changes clocks earlier in spring (2nd Sunday of March) and later in fall (1st Sunday of November) than Europe (last Sunday of March and October), so for about <strong>3 weeks in March</strong> and <strong>1 week around early November</strong> every gap is <strong>1 hour smaller</strong> (France = New York + 5 h)</dd>
+          <dt>Conversion table</dt>
+          <dd>
+            <figure class="figure">
+              <a href="../kb_images/temporary_pasted_image_20261217_112809.png" target="_blank" rel="noopener" title="Open full size">
+                <img src="../kb_images/temporary_pasted_image_20261217_112809.png" alt="Hour-by-hour conversion table between France, New York, and Los Angeles, in 24-hour and AM/PM formats, with France 3 PM to 10 PM (New York 9 AM to 4 PM) highlighted">
+              </a>
+            </figure>
+          </dd>
+        </dl>
+      </div>
+    </article>
+
   </div>
 
   <footer>
-    Source: JCR research. Created 2026-10-25.
+    Source: JCR research. Created 2026-10-25, updated 2026-12-17.
   </footer>
 
 </div>
